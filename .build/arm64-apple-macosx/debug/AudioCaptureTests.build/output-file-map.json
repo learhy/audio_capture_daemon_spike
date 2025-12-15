@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCaptureTests.build/master.swiftdeps"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Tests/AudioCaptureTests/WAVStreamWriterTests.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCaptureTests.build/WAVStreamWriterTests.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCaptureTests.build/WAVStreamWriterTests.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCaptureTests.build/WAVStreamWriterTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCaptureTests.build/WAVStreamWriterTests.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCaptureTests.build/WAVStreamWriterTests.dia"
+  }
+}

@@ -1,0 +1,3 @@
+module AudioCapturePackageTests {
+    header "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapturePackageTests.build/include/AudioCapturePackageTests-Swift.h"
+}

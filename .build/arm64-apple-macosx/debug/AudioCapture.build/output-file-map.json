@@ -1,0 +1,82 @@
+{
+  "": {
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/master.swiftdeps"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/AppConfig.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AppConfig.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AppConfig.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AppConfig~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AppConfig.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AppConfig.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/AudioCaptureDaemonMain.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioCaptureDaemonMain.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioCaptureDaemonMain.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioCaptureDaemonMain~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioCaptureDaemonMain.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioCaptureDaemonMain.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/AudioMixer.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioMixer.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioMixer.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioMixer~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioMixer.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/AudioMixer.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/CaptureManager.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/CaptureManager.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/CaptureManager.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/CaptureManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/CaptureManager.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/CaptureManager.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/DualLogger.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/DualLogger.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/DualLogger.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/DualLogger~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/DualLogger.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/DualLogger.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/MicCapture.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/MicCapture.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/MicCapture.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/MicCapture~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/MicCapture.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/MicCapture.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/PermissionChecker.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/PermissionChecker.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/PermissionChecker.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/PermissionChecker~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/PermissionChecker.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/PermissionChecker.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/StreamHandler.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/StreamHandler.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/StreamHandler.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/StreamHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/StreamHandler.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/StreamHandler.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/TeamsDetector.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/TeamsDetector.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/TeamsDetector.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/TeamsDetector~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/TeamsDetector.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/TeamsDetector.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/WAVStreamWriter.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVStreamWriter.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVStreamWriter.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVStreamWriter~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVStreamWriter.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVStreamWriter.dia"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/Sources/WAVWriter.swift": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVWriter.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVWriter.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVWriter~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVWriter.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/debug/AudioCapture.build/WAVWriter.dia"
+  }
+}

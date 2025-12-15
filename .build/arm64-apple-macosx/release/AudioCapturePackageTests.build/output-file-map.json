@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.build/AudioCapturePackageTests.d",
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.build/AudioCapturePackageTests.o",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.build/master.swiftdeps"
+  },
+  "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.derived/runner.swift": {
+    "object": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/dan.rohan/My Drive/software_projects/audio_capture_daemon_spike/.build/arm64-apple-macosx/release/AudioCapturePackageTests.build/runner.dia"
+  }
+}
